@@ -44,7 +44,7 @@ Whether you are using a third-party request client, like `got` or `axios`, or re
 
 That also means you already know about the dangers of patching globals too. Those dangers manifest greatly in network mocking because it often _throws away the network code_. While you don't want the actual request to happen during tests, the "later" you establish the interception, the better. You wouldn't want GET requests with a body to be treated with mock responses, would you?
 
-> If you would like to dive deeper into the request interception in JavaScript, I have written a series of articles on API mocking. The best place to start is by reading :scroll: [The Request Journey](https://egghead.io/blog/understanding-api-mocking-the-http-request-journey).
+> If you would like to dive deeper into the request interception in JavaScript, I have written a series of articles on API mocking. The best place to start is by reading :scroll: [The Request Journey](https://egghead.io/understanding-api-mocking-part-1-the-http-request-journey~x2xsy).
 
 Mocking introduces deviations, so you naturally want to minimize how much your tested code diverges from its behavior in production. There are multiple API mocking solutions out there, and I encourage you to explore them all, but some tend to diverge your code more than others.
 
